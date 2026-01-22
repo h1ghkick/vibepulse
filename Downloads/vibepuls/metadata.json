@@ -1,0 +1,8 @@
+
+{
+  "name": "VibePulse AI",
+  "description": "An AI-powered music companion that uses Gemini to detect your emotions through the camera and syncs a reactive visualizer to your mood and Spotify playback.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
